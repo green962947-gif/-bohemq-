@@ -1,773 +1,937 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-<meta name="theme-color" content="#1a3a5c">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="보험큐">
-<title>보험큐</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>보험큐 | 실비·응급실 청구 서류 안내 &amp; 보험 상담 (이선아)</title>
+<meta name="description" content="병원 인하우스 청구 담당자 이선아가 안내하는 실손·응급실 보험금 청구 서류 체크, 보장 점검, 부산·경남 대면 및 전국 비대면 상담.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="이선아">
+<meta name="theme-color" content="#1B365D">
+<link rel="canonical" href="https://green962947-gif.github.io/-bohemq-/">
+
+<!-- 공유(Open Graph) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="보험큐">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="보험큐 | 실비·응급실 청구 서류 안내 &amp; 보험 상담 (이선아)">
+<meta property="og:description" content="병원 인하우스 청구 담당자 이선아가 안내하는 실손·응급실 보험금 청구 서류 체크, 보장 점검, 부산·경남 대면 및 전국 비대면 상담.">
+<meta property="og:url" content="https://green962947-gif.github.io/-bohemq-/">
+<meta name="twitter:card" content="summary">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231B365D'/%3E%3Cpath d='M32 13l16 6v12c0 10.2-6.8 17-16 20-9.2-3-16-9.8-16-20V19z' fill='%231F6F5F'/%3E%3Cpath d='M24 32l6 6 11-12' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<!-- 한글 웹폰트(선택): 불러오지 못해도 시스템 한글 글꼴로 정상 표시됩니다 -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+
 <style>
-  :root {
-    --primary: #1a7fe8;
-    --accent: #f47b20;
-    --car: #2196f3;
-    --driver: #4caf50;
-    --cancer: #e91e8c;
-    --white: #ffffff;
-    --gray: #888;
-    --light: #f7f8fa;
-    --border: #e5e5e5;
+  :root{
+    --navy:#1B365D; --navy-d:#122642; --navy-l:#27486F;
+    --green:#1F6F5F; --green-d:#17564A; --green-m:#3E8E7E; --green-l:#E6F1EE; --green-xl:#F1F8F6;
+    --ink:#27313D; --muted:#5B6775; --line:#D8DEE6; --bg:#F4F6F9; --card:#FFFFFF;
+    --amber:#9A5B12; --amber-bg:#FDF4E7; --amber-line:#E3B778;
+    --kakao:#FEE500; --kakao-ink:#3A1D1D;
+    --danger:#C0392B;
+    --shadow:0 1px 2px rgba(18,38,66,.06), 0 8px 24px rgba(18,38,66,.07);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","맑은 고딕",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16px;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere;
+  }
+  button,input{font-family:inherit}
+  a{color:inherit}
+  .skip-link{position:absolute;left:-9999px;top:0;z-index:200;background:#fff;color:var(--navy);padding:8px 12px;border-radius:8px;font-weight:700}
+  .skip-link:focus{left:8px;top:8px}
+
+  .container{width:100%;max-width:960px;margin:0 auto;padding:0 18px}
+  .container.narrow{max-width:760px}
+
+  /* ============ 상단 바 ============ */
+  .topbar{position:sticky;top:0;z-index:60;background:rgba(18,38,66,.94);border-bottom:1px solid rgba(255,255,255,.08);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+  .topbar-in{max-width:960px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .brand{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:#fff;min-width:0}
+  .brand-mark{width:30px;height:30px;display:inline-flex;flex:0 0 30px}
+  .brand-mark svg{width:100%;height:100%;display:block}
+  .brand-text{display:flex;flex-direction:column;line-height:1.15;white-space:nowrap}
+  .brand-text strong{font-size:17px;font-weight:900;letter-spacing:-.01em}
+  .brand-text small{font-size:10.5px;color:#9DB6D4;letter-spacing:.02em}
+  .topnav{display:flex;align-items:center;gap:2px}
+  .topnav a{color:#D7E2F0;text-decoration:none;font-size:13.5px;font-weight:700;padding:8px 10px;border-radius:9px;white-space:nowrap}
+  .topnav a:hover{background:rgba(255,255,255,.08)}
+  .topnav a.topnav-kakao{background:var(--kakao);color:var(--kakao-ink);padding:8px 12px;margin-left:6px}
+  .topnav a.topnav-kakao:hover{background:#f5dc00}
+  @media (max-width:640px){
+    .topnav a.toplink{display:none}
+    .brand-text small{display:none}
   }
 
-  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  /* ============ 버튼 ============ */
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:14px 20px;border-radius:12px;border:1.5px solid transparent;
+    font-weight:700;font-size:15.5px;line-height:1.3;text-decoration:none;cursor:pointer;
+    transition:transform .15s ease,background .15s ease,box-shadow .15s ease,filter .15s ease;
+  }
+  .btn:active{transform:scale(.98)}
+  .btn:focus-visible{outline:3px solid rgba(62,142,126,.55);outline-offset:2px}
+  .btn svg{width:19px;height:19px;flex:0 0 19px}
+  .btn-primary{background:var(--green);color:#fff;box-shadow:0 6px 16px rgba(31,111,95,.28)}
+  .btn-primary:hover{background:var(--green-d)}
+  .btn-primary:disabled{opacity:.65;cursor:default}
+  .btn-kakao{background:var(--kakao);color:var(--kakao-ink);box-shadow:0 6px 16px rgba(0,0,0,.14)}
+  .btn-kakao:hover{filter:brightness(.97)}
+  .btn-ghost{background:transparent;color:var(--navy);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--green-m)}
+  .btn-block{display:flex;width:100%}
 
-  body {
-    font-family: 'Noto Sans KR', sans-serif;
-    background: var(--light);
-    min-height: 100vh;
-    max-width: 480px;
-    margin: 0 auto;
-    overflow-x: hidden;
+  /* ============ 히어로 ============ */
+  .hero{
+    background:radial-gradient(900px 420px at 85% -10%, rgba(62,142,126,.38), transparent 62%),
+               linear-gradient(160deg, var(--navy) 0%, var(--navy-d) 100%);
+    color:#fff;padding:54px 0 46px;position:relative;overflow:hidden;
   }
+  .hero::after{content:"";position:absolute;left:-90px;bottom:-130px;width:290px;height:290px;border-radius:50%;background:rgba(255,255,255,.04);pointer-events:none}
+  .hero-in{position:relative;z-index:1;text-align:center;display:flex;flex-direction:column;align-items:center}
+  .hero-badge{display:inline-flex;align-items:center;gap:8px;margin:0 0 18px;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);font-size:12.5px;font-weight:700;color:#E3ECF7}
+  .hero-badge .dot{width:7px;height:7px;border-radius:50%;background:#6FD8C0;box-shadow:0 0 0 4px rgba(111,216,192,.18);flex:0 0 7px}
+  .hero h1{margin:0;font-size:clamp(27px,5.4vw,44px);line-height:1.28;font-weight:900;letter-spacing:-.02em}
+  .hero h1 .hl{color:#9FE3D2}
+  .hero-sub{margin:16px 0 0;color:#C9D6E6;font-size:clamp(14.5px,2.2vw,17px);line-height:1.7;max-width:640px}
+  .hero-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px;width:100%}
+  .hero-trust{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 9px;margin:26px 0 0;padding:0}
+  .hero-trust li{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:#C9D6E6;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.13);padding:6px 11px;border-radius:999px}
+  .hero-trust svg{width:13px;height:13px;flex:0 0 13px;color:#6FD8C0}
+  @media (max-width:560px){
+    .hero{padding:38px 0 34px}
+    .hero-actions{flex-direction:column}
+    .hero-actions .btn{width:100%}
+  }
+  @media (max-width:380px){ .hero h1{font-size:25px} }
 
-  /* 스크린 관리 */
-  .screen { display: none; min-height: 100vh; }
-  .screen.active { display: block; }
+  /* ============ 섹션 공통 ============ */
+  .section{padding:50px 0;scroll-margin-top:62px}
+  .sec-head{text-align:center;margin-bottom:22px}
+  .sec-kicker{display:inline-block;font-size:12px;font-weight:800;color:var(--green);letter-spacing:.06em;background:var(--green-l);padding:4px 11px;border-radius:999px}
+  .sec-head h2{margin:10px 0 0;font-size:clamp(21px,3.6vw,28px);font-weight:900;color:var(--navy);letter-spacing:-.02em;line-height:1.35}
+  .sec-head p{margin:8px auto 0;color:var(--muted);font-size:14.5px;max-width:580px}
 
-  /* ===== 선택 화면 ===== */
-  #selectScreen {
-    background: var(--primary);
-    position: relative;
-    overflow: hidden;
+  /* ============ 서류 빠른 확인 ============ */
+  .tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:16px}
+  .tab{
+    appearance:none;-webkit-appearance:none;border:1.5px solid var(--line);background:#fff;color:var(--navy);
+    font-size:13.5px;font-weight:700;line-height:1.3;padding:10px 14px;border-radius:999px;cursor:pointer;
+    transition:background .15s,border-color .15s,color .15s,box-shadow .15s;
   }
-  #selectScreen::before {
-    content: '';
-    position: absolute;
-    top: -100px;
-    right: -100px;
-    width: 300px;
-    height: 300px;
-    background: rgba(255,255,255,0.04);
-    border-radius: 50%;
-  }
-  #selectScreen::after {
-    content: '';
-    position: absolute;
-    bottom: -80px;
-    left: -80px;
-    width: 250px;
-    height: 250px;
-    background: rgba(255,255,255,0.03);
-    border-radius: 50%;
-  }
+  .tab:hover{border-color:var(--green-m)}
+  .tab[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:#fff;box-shadow:0 4px 12px rgba(27,54,93,.22)}
+  .tab:focus-visible{outline:3px solid rgba(62,142,126,.55);outline-offset:2px}
 
-  .select-header {
-    padding: 56px 28px 32px;
-    position: relative;
-    z-index: 1;
+  .panel{display:none;background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 16px;box-shadow:var(--shadow)}
+  .panel.active{display:block;animation:fadeUp .25s ease}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .panel-head h3{margin:0;font-size:18.5px;font-weight:900;color:var(--navy);letter-spacing:-.01em;line-height:1.4}
+  .panel-head p{margin:5px 0 0;font-size:13.5px;color:var(--muted)}
+
+  .checks{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:1fr;gap:9px}
+  .checks li{display:flex;gap:10px;align-items:flex-start;background:var(--green-xl);border:1px solid #DCEBE6;border-radius:11px;padding:10px 12px}
+  .checks .ck{flex:0 0 20px;width:20px;height:20px;border-radius:50%;background:var(--green);color:#fff;font-size:12px;font-weight:900;display:inline-flex;align-items:center;justify-content:center;margin-top:2px;line-height:1}
+  .checks b{display:block;font-size:14.5px;font-weight:700;color:var(--ink);line-height:1.45}
+  .checks p{display:block;margin:1px 0 0;font-size:12.5px;color:var(--muted);line-height:1.55}
+
+  .tip{margin:16px 0 0;background:var(--amber-bg);border:1px solid var(--amber-line);color:#6B420C;border-radius:11px;padding:11px 13px;font-size:13px;line-height:1.62}
+  .tip b{color:var(--amber);margin-right:4px}
+  .panel-cta{margin-top:16px;display:flex;justify-content:flex-end}
+  .sec-note{margin:16px auto 0;text-align:center;font-size:12.5px;color:var(--muted);max-width:640px}
+  @media (min-width:760px){
+    .checks{grid-template-columns:1fr 1fr}
+    .panel{padding:26px 28px}
   }
-  .brand-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    background: rgba(255,255,255,0.12);
-    border: 1px solid rgba(255,255,255,0.2);
-    border-radius: 20px;
-    padding: 6px 14px;
-    margin-bottom: 20px;
-  }
-  .brand-dot {
-    width: 8px;
-    height: 8px;
-    background: var(--accent);
-    border-radius: 50%;
-    animation: pulse 2s infinite;
-  }
-  @keyframes pulse {
-    0%, 100% { opacity: 1; transform: scale(1); }
-    50% { opacity: 0.6; transform: scale(1.3); }
-  }
-  .brand-badge span {
-    font-size: 12px;
-    font-weight: 700;
-    color: rgba(255,255,255,0.9);
-    letter-spacing: 0.5px;
-  }
-  .select-title {
-    font-size: 28px;
-    font-weight: 900;
-    color: white;
-    line-height: 1.35;
-    margin-bottom: 10px;
-  }
-  .select-title em {
-    color: var(--accent);
-    font-style: normal;
-  }
-  .select-sub {
-    font-size: 14px;
-    color: rgba(255,255,255,0.6);
-    line-height: 1.6;
+  @media (max-width:560px){
+    .panel-cta .btn{width:100%}
+    .tabs{gap:6px}
+    .tab{font-size:13px;padding:9px 12px}
   }
 
-  .select-cards {
-    padding: 8px 20px 40px;
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    position: relative;
-    z-index: 1;
+  /* ============ 진행 순서 ============ */
+  .steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 18px;padding:0;counter-reset:step}
+  .steps li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 10px 12px;font-size:12.5px;color:var(--muted);line-height:1.5;text-align:center}
+  .steps li::before{counter-increment:step;content:counter(step);display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:var(--green-l);color:var(--green);font-weight:900;font-size:12px;margin-bottom:5px}
+  .steps b{display:block;color:var(--navy);font-size:13.5px}
+  .steps span{display:block}
+  @media (max-width:640px){
+    .steps{grid-template-columns:1fr;gap:7px}
+    .steps li{display:flex;align-items:center;gap:10px;text-align:left;padding:10px 13px}
+    .steps li::before{margin:0;flex:0 0 22px}
   }
 
-  .ins-card {
-    background: rgba(255,255,255,0.07);
-    border: 1.5px solid rgba(255,255,255,0.12);
-    border-radius: 18px;
-    padding: 22px 20px;
-    cursor: pointer;
-    transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    -webkit-tap-highlight-color: transparent;
-  }
-  .ins-card:active { transform: scale(0.97); }
+  /* ============ 문의 폼 ============ */
+  .section-form{background:linear-gradient(180deg, rgba(230,241,238,.55) 0%, rgba(244,246,249,0) 100%)}
+  .expect{display:inline-block;margin-top:12px;background:var(--green-l);color:var(--green-d);font-weight:700;font-size:13.5px;padding:8px 14px;border-radius:10px}
+  .form-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 16px;box-shadow:var(--shadow);scroll-margin-top:70px}
+  .topic-notice{margin:0 0 14px;display:flex;align-items:center;gap:6px;background:var(--navy);color:#fff;font-size:13px;font-weight:600;padding:9px 12px;border-radius:10px}
+  .topic-notice b{color:#9FE3D2;font-weight:800}
+  .topic-notice[hidden]{display:none}
 
-  .ins-card.car:hover, .ins-card.car:active { background: rgba(33,150,243,0.2); border-color: var(--car); }
-  .ins-card.driver:hover, .ins-card.driver:active { background: rgba(76,175,80,0.2); border-color: var(--driver); }
-  .ins-card.cancer:hover, .ins-card.cancer:active { background: rgba(233,30,140,0.2); border-color: var(--cancer); }
-  .ins-card.caregiver:hover, .ins-card.caregiver:active { background: rgba(255,152,0,0.2); border-color: #ff9800; }
-  .ins-card.dementia:hover, .ins-card.dementia:active { background: rgba(103,58,183,0.2); border-color: #673ab7; }
+  .field{border:0;margin:0 0 16px;padding:0;min-width:0}
+  .field > label,.field > legend{display:flex;align-items:center;gap:6px;font-size:13.5px;font-weight:700;color:var(--navy);margin-bottom:7px;padding:0}
+  .req{font-size:10.5px;font-weight:800;color:#fff;background:var(--green);padding:1px 6px;border-radius:999px;line-height:1.6}
+  .opt{font-size:10.5px;font-weight:800;color:var(--muted);background:#EEF1F5;padding:1px 6px;border-radius:999px;line-height:1.6}
+  .field input[type="text"],.field input[type="tel"]{
+    width:100%;padding:13px 14px;border:1.5px solid var(--line);border-radius:11px;
+    font-size:15.5px;color:var(--ink);background:#fff;outline:none;
+    transition:border-color .15s,box-shadow .15s;appearance:none;
+  }
+  .field input::placeholder{color:#96A1AE}
+  .field input:focus{border-color:var(--green-m);box-shadow:0 0 0 3px rgba(62,142,126,.16)}
+  .field input.invalid{border-color:var(--danger);background:#FFF8F7}
 
-  .ins-icon {
-    width: 54px;
-    height: 54px;
-    border-radius: 14px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 26px;
-    flex-shrink: 0;
-  }
-  .ins-card.car .ins-icon { background: #ffe4ef; }
-  .ins-card.driver .ins-icon { background: #ffe4ef; }
-  .ins-card.cancer .ins-icon { background: #ffe4ef; }
-  .ins-card.caregiver .ins-icon { background: #ffe4ef; }
-  .ins-card.dementia .ins-icon { background: #ffe4ef; }
+  .grid-2{display:grid;grid-template-columns:1fr;gap:0 14px}
+  @media (min-width:640px){ .grid-2{grid-template-columns:1fr 1fr} }
 
-  .ins-info { flex: 1; }
-  .ins-name {
-    font-size: 17px;
-    font-weight: 800;
-    color: white;
-    margin-bottom: 4px;
+  .chips{display:flex;flex-wrap:wrap;gap:7px}
+  .chip{position:relative;display:inline-flex}
+  .chip input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+  .chip span{
+    display:inline-flex;align-items:center;padding:9px 13px;border:1.5px solid var(--line);border-radius:999px;
+    background:#fff;color:var(--ink);font-size:13.5px;font-weight:700;cursor:pointer;line-height:1.3;
+    transition:background .15s,border-color .15s,color .15s;
   }
-  .ins-desc {
-    font-size: 12px;
-    color: rgba(255,255,255,0.55);
-    line-height: 1.5;
-  }
-  .ins-arrow {
-    font-size: 18px;
-    color: rgba(255,255,255,0.4);
-  }
+  .chip span:hover{border-color:var(--green-m)}
+  .chip input:checked + span{background:var(--navy);border-color:var(--navy);color:#fff}
+  .chip input:focus-visible + span{outline:3px solid rgba(62,142,126,.55);outline-offset:2px}
 
-  /* ===== 폼 화면 ===== */
-  #formScreen { background: var(--light); }
+  .phone-wrap{display:flex;gap:8px}
+  .phone-prefix{flex:0 0 62px;display:inline-flex;align-items:center;justify-content:center;border:1.5px solid var(--line);border-radius:11px;background:#F0F3F7;font-weight:800;font-size:15px;color:var(--navy)}
+  .phone-wrap input{flex:1;min-width:0}
 
-  .form-top {
-    padding: 0 0 20px;
-    position: relative;
-  }
-  .form-hero {
-    padding: 48px 24px 28px;
-    position: relative;
-    overflow: hidden;
-  }
-  .form-hero.car { background: linear-gradient(135deg, #1565c0, #1e88e5); }
-  .form-hero.driver { background: linear-gradient(135deg, #2e7d32, #43a047); }
-  .form-hero.cancer { background: linear-gradient(135deg, #e63946, #ff6b6b); }
-  .form-hero.caregiver { background: linear-gradient(135deg, #e65100, #ff9800); }
-  .form-hero.dementia { background: linear-gradient(135deg, #4a148c, #7b1fa2); }
+  .safe-note{display:flex;align-items:flex-start;gap:7px;margin:2px 0 14px;font-size:12.5px;color:var(--muted);background:var(--green-xl);border:1px solid #DCEBE6;border-radius:10px;padding:9px 11px;line-height:1.55}
+  .safe-note svg{width:15px;height:15px;flex:0 0 15px;margin-top:2px;color:var(--green)}
 
-  .back-btn {
-    position: absolute;
-    top: 16px;
-    left: 16px;
-    width: 36px;
-    height: 36px;
-    background: rgba(255,255,255,0.2);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    font-size: 16px;
-    color: white;
-    border: none;
-  }
-  .form-hero-icon {
-    font-size: 44px;
-    margin-bottom: 12px;
-  }
-  .form-hero-title {
-    font-size: 22px;
-    font-weight: 900;
-    color: white;
-    margin-bottom: 6px;
-    line-height: 1.4;
-  }
-  .form-hero-sub {
-    font-size: 13px;
-    color: rgba(255,255,255,0.75);
-    line-height: 1.6;
+  .consents{display:flex;flex-direction:column;gap:9px;margin-bottom:16px;background:#F8FAFC;border:1px solid var(--line);border-radius:14px;padding:13px 12px}
+  .consent-row{display:flex;align-items:flex-start;gap:9px;cursor:pointer}
+  .consent-row input{width:19px;height:19px;flex:0 0 19px;margin:3px 0 0;accent-color:var(--green);cursor:pointer}
+  .consent-text{font-size:13.5px;line-height:1.5;color:var(--ink);font-weight:600}
+  .consent-text b{color:var(--navy);font-weight:800}
+  .consent-text b.opt-tag{color:var(--muted);font-weight:700}
+  .consent-details{margin:0 0 0 28px}
+  .consent-details summary{font-size:12px;color:var(--green);font-weight:700;cursor:pointer;padding:2px 0}
+  .consent-details ul{margin:6px 0 2px;padding:10px 12px 10px 24px;background:#fff;border:1px solid var(--line);border-radius:10px;font-size:12px;color:var(--muted);line-height:1.6}
+  .consent-details li{margin:2px 0}
+  .consent-details b{color:var(--ink)}
+  .consent-help{margin:2px 0 0;font-size:11.5px;color:var(--muted)}
+  .field-error{margin:6px 0 0;font-size:12px;color:var(--danger);font-weight:600}
+  .field-error[hidden]{display:none}
+
+  .form-status{margin:10px 0 0;text-align:center;font-size:13px;font-weight:600;color:var(--muted)}
+  .form-status.error{color:var(--danger)}
+  .form-status:empty{display:none}
+
+  .noscript-note{margin:0 0 14px;background:var(--amber-bg);border:1px solid var(--amber-line);color:#6B420C;border-radius:10px;padding:9px 11px;font-size:12.5px}
+
+  .success{text-align:center;padding:14px 4px 4px}
+  .success[hidden]{display:none}
+  .success-icon{width:64px;height:64px;border-radius:50%;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;background:var(--green);color:#fff;font-size:28px;font-weight:900;box-shadow:0 8px 20px rgba(31,111,95,.3)}
+  .success h3{margin:0 0 6px;font-size:20px;color:var(--navy);font-weight:900}
+  .success p{margin:0 0 18px;color:var(--muted);font-size:14px;line-height:1.7}
+  .success .btn{margin-top:8px}
+
+  /* ============ 바로 연결 ============ */
+  .section-links{background:#fff;border-top:1px solid var(--line)}
+  .links-title{margin:0 0 16px;text-align:center;font-size:20px;font-weight:900;color:var(--navy);letter-spacing:-.01em}
+  .link-cards{display:grid;grid-template-columns:1fr;gap:10px}
+  .link-card{display:flex;align-items:center;gap:12px;padding:14px 15px;border:1.5px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);background:#fff;transition:border-color .15s,box-shadow .15s,transform .15s}
+  .link-card:hover{border-color:var(--green-m);box-shadow:var(--shadow);transform:translateY(-1px)}
+  .link-card:focus-visible{outline:3px solid rgba(62,142,126,.55);outline-offset:2px}
+  .lc-ico{flex:0 0 42px;width:42px;height:42px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center}
+  .lc-ico svg{width:22px;height:22px}
+  .link-card.kakao .lc-ico{background:var(--kakao);color:var(--kakao-ink)}
+  .link-card.blog .lc-ico{background:#03C75A;color:#fff}
+  .link-card.play .lc-ico{background:#01875F;color:#fff}
+  .lc-body{display:flex;flex-direction:column;line-height:1.4;min-width:0}
+  .lc-body b{font-size:14.5px;font-weight:800;color:var(--navy)}
+  .lc-body small{font-size:12.5px;color:var(--muted)}
+  .link-card .arrow{margin-left:auto;color:#9AA6B4;font-size:19px;line-height:1;flex:0 0 auto}
+  @media (min-width:760px){
+    .link-cards{grid-template-columns:repeat(3,1fr)}
+    .link-card{flex-direction:column;text-align:center;gap:8px;padding:20px 14px}
+    .link-card .lc-body{align-items:center}
+    .link-card .arrow{display:none}
   }
 
-  /* 보험사 배너 */
-  .insurer-bar {
-    background: white;
-    padding: 10px 16px;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    border-bottom: 1px solid var(--border);
-    overflow-x: auto;
-    -ms-overflow-style: none;
-    scrollbar-width: none;
-  }
-  .insurer-bar::-webkit-scrollbar { display: none; }
-  .insurer-logo {
-    font-size: 10px;
-    font-weight: 700;
-    color: #666;
-    display: flex;
-    align-items: center;
-    gap: 4px;
-    white-space: nowrap;
-  }
-  .insurer-logo .dot {
-    width: 6px;
-    height: 6px;
-    border-radius: 50%;
-    flex-shrink: 0;
-  }
+  /* ============ 푸터 ============ */
+  .footer{background:var(--navy-d);color:#B9C8DA;padding:28px 0 32px;font-size:12.5px;line-height:1.7}
+  .footer .container{max-width:760px}
+  .footer-brand{color:#fff;font-weight:800;font-size:14px;margin:0 0 8px}
+  .footer p{margin:0 0 8px}
+  .footer .org-info{color:#E3ECF7;font-weight:600}
+  .footer .copyright{margin-top:14px;color:#7F93AB}
 
-  .form-body {
-    padding: 20px 20px 120px;
-  }
-
-  .form-notice {
-    background: white;
-    border-radius: 12px;
-    padding: 14px 16px;
-    margin-bottom: 16px;
-    font-size: 13px;
-    color: #555;
-    line-height: 1.6;
-    border: 1px solid var(--border);
-    text-align: center;
-  }
-  .form-notice strong { color: var(--primary); }
-
-  .field-group { margin-bottom: 12px; }
-  .field-label {
-    font-size: 12px;
-    font-weight: 700;
-    color: #555;
-    margin-bottom: 6px;
-    padding-left: 2px;
-  }
-
-  input[type="text"], input[type="tel"] {
-    width: 100%;
-    padding: 15px 16px;
-    border: 1.5px solid var(--border);
-    border-radius: 12px;
-    font-size: 15px;
-    font-family: 'Noto Sans KR', sans-serif;
-    color: #222;
-    background: white;
-    outline: none;
-    transition: border-color 0.2s;
-  }
-  input:focus { border-color: var(--accent); }
-  input.error { border-color: #ef4444; }
-  input::placeholder { color: #ccc; }
-
-  .phone-wrap { display: flex; gap: 8px; }
-  .phone-prefix {
-    flex: 0 0 64px;
-    padding: 15px 12px;
-    border: 1.5px solid var(--border);
-    border-radius: 12px;
-    font-size: 15px;
-    font-family: 'Noto Sans KR', sans-serif;
-    color: #444;
-    background: #fafafa;
-    text-align: center;
-    font-weight: 700;
-  }
-
-  .field-error {
-    font-size: 11px;
-    color: #ef4444;
-    margin-top: 4px;
-    padding-left: 2px;
-    display: none;
-  }
-  .field-error.show { display: block; }
-
-  .bottom-cta {
-    position: fixed;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 100%;
-    max-width: 480px;
-    background: white;
-    padding: 14px 20px 28px;
-    border-top: 1px solid var(--border);
-    box-shadow: 0 -4px 20px rgba(0,0,0,0.08);
-  }
-
-  .btn-submit {
-    width: 100%;
-    padding: 17px;
-    border: none;
-    border-radius: 14px;
-    font-size: 16px;
-    font-weight: 800;
-    color: white;
-    cursor: pointer;
-    font-family: 'Noto Sans KR', sans-serif;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    transition: all 0.2s;
-    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
-  }
-  .btn-submit.car { background: linear-gradient(135deg, #1565c0, #1e88e5); }
-  .btn-submit.driver { background: linear-gradient(135deg, #2e7d32, #43a047); }
-  .btn-submit.cancer { background: linear-gradient(135deg, #e63946, #ff6b6b); }
-  .btn-submit.caregiver { background: linear-gradient(135deg, #e65100, #ff9800); }
-  .btn-submit.dementia { background: linear-gradient(135deg, #4a148c, #7b1fa2); }
-  .btn-submit:active { transform: scale(0.98); }
-  .btn-submit:disabled { opacity: 0.7; }
-
-  .bottom-notice {
-    text-align: center;
-    font-size: 10px;
-    color: #bbb;
-    margin-top: 8px;
-    line-height: 1.6;
-  }
-
-  /* ===== 완료 화면 ===== */
-  #completeScreen {
-    display: none;
-    background: white;
-    text-align: center;
-    padding: 80px 28px 40px;
-    min-height: 100vh;
-  }
-  #completeScreen.active { display: block; }
-
-  .complete-icon {
-    width: 88px;
-    height: 88px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 40px;
-    margin: 0 auto 24px;
-    animation: popIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
-  }
-  .complete-icon.car { background: linear-gradient(135deg, #1565c0, #1e88e5); box-shadow: 0 8px 24px rgba(30,136,229,0.35); }
-  .complete-icon.driver { background: linear-gradient(135deg, #2e7d32, #43a047); box-shadow: 0 8px 24px rgba(67,160,71,0.35); }
-  .complete-icon.cancer { background: linear-gradient(135deg, #e63946, #ff6b6b); box-shadow: 0 8px 24px rgba(255,107,107,0.35); }
-  .complete-icon.caregiver { background: linear-gradient(135deg, #e65100, #ff9800); box-shadow: 0 8px 24px rgba(255,152,0,0.35); }
-  .complete-icon.dementia { background: linear-gradient(135deg, #4a148c, #7b1fa2); box-shadow: 0 8px 24px rgba(123,31,162,0.35); }
-
-  @keyframes popIn {
-    from { transform: scale(0); opacity: 0; }
-    to { transform: scale(1); opacity: 1; }
-  }
-
-  .complete-title {
-    font-size: 24px;
-    font-weight: 900;
-    color: #222;
-    margin-bottom: 12px;
-  }
-  .complete-desc {
-    font-size: 14px;
-    color: var(--gray);
-    line-height: 1.8;
-    margin-bottom: 32px;
-  }
-  .complete-desc strong { color: #222; }
-
-  .complete-info {
-    background: var(--light);
-    border-radius: 14px;
-    padding: 16px;
-    margin-bottom: 20px;
-    font-size: 13px;
-    color: #555;
-    line-height: 1.7;
-  }
-
-  .btn-kakao {
-    width: 100%;
-    padding: 16px;
-    background: #FEE500;
-    border: none;
-    border-radius: 14px;
-    font-size: 15px;
-    font-weight: 800;
-    color: #3A1D1D;
-    cursor: pointer;
-    font-family: 'Noto Sans KR', sans-serif;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    margin-bottom: 12px;
-  }
-
-  .btn-back-home {
-    width: 100%;
-    padding: 14px;
-    background: white;
-    border: 1.5px solid var(--border);
-    border-radius: 14px;
-    font-size: 14px;
-    font-weight: 700;
-    color: #666;
-    cursor: pointer;
-    font-family: 'Noto Sans KR', sans-serif;
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    *{animation:none !important;transition:none !important}
   }
 </style>
+
+<!-- 구조화 데이터: Person / Service / FAQPage (허위 평점·수치 없음) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://green962947-gif.github.io/-bohemq-/#website",
+      "url": "https://green962947-gif.github.io/-bohemq-/",
+      "name": "보험큐",
+      "inLanguage": "ko-KR",
+      "description": "병원 인하우스 청구 담당자 이선아가 안내하는 실손·응급실 보험금 청구 서류 체크, 보장 점검, 부산·경남 대면 및 전국 비대면 상담."
+    },
+    {
+      "@type": "Person",
+      "@id": "https://green962947-gif.github.io/-bohemq-/#person",
+      "name": "이선아",
+      "alternateName": "보험해결사 선아",
+      "jobTitle": "보험금 청구·상담 담당자",
+      "description": "병원 인하우스에서 보험금 청구·상담 업무를 하며, 실손·응급실 청구 서류와 보장 점검을 안내합니다.",
+      "knowsAbout": ["실손보험 청구 서류", "응급실 진료비 청구", "보험금 청구 절차", "보장 점검", "자동차보험", "운전자보험", "암보험", "간병보험", "치매보험"],
+      "sameAs": ["https://pf.kakao.com/_DDESn", "https://blog.naver.com/suna9629"]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://green962947-gif.github.io/-bohemq-/#service",
+      "name": "보험금 청구 서류 안내 및 보험 상담",
+      "serviceType": "보험금 청구 서류 안내, 보장 점검 상담",
+      "provider": { "@id": "https://green962947-gif.github.io/-bohemq-/#person" },
+      "areaServed": [
+        { "@type": "City", "name": "부산광역시" },
+        { "@type": "AdministrativeArea", "name": "경상남도" },
+        { "@type": "Country", "name": "대한민국" }
+      ],
+      "url": "https://green962947-gif.github.io/-bohemq-/",
+      "availableChannel": {
+        "@type": "ServiceChannel",
+        "name": "카카오톡 채널 보험해결사 선아",
+        "serviceUrl": "https://pf.kakao.com/_DDESn"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://green962947-gif.github.io/-bohemq-/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "실손보험 통원·약값 청구에는 어떤 서류가 필요하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "진료비 계산서·영수증, 진료비 세부내역서를 기본으로 챙기고, 정액 담보 청구나 보험사 요청 시 진단서 또는 진료확인서를 준비합니다. 약국 약값은 처방전과 약제비 계산서·영수증이 필요하며, 병원·보험사·가입 세대에 따라 필요 서류가 달라질 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "응급실 진료비를 청구할 때 무엇을 챙겨야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "진료비 계산서·영수증과 세부내역서(응급의료관리료·응급처치료·응급 CT·MRI 등), 응급실 진료기록지·초진기록지, 중증도 분류(KTAS) 등급, 진단서 또는 소견서를 챙깁니다. 입원으로 이어졌다면 입·퇴원확인서를, 사설 구급차를 이용했다면 이송처치료 영수증을 함께 준비합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "입원·수술을 받으면 어떤 서류를 받아 둬야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "퇴원 시 진료비 계산서·영수증, 진료비 세부내역서, 입·퇴원확인서, 진단서를 받고, 수술을 받았다면 수술기록지와 수술 전후 영상 판독지·조직검사 결과지를 함께 챙깁니다. 응급실을 거쳐 입원했다면 응급실 영수증도 필요합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "암·뇌·심장 진단비 청구에는 어떤 서류가 필요한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "진단서(병명·상병코드·최초 진단일), 조직검사 결과지·병리보고서, 영상 판독지가 핵심이며, 수술·입원 기록을 함께 준비합니다. 뇌 질환은 뇌 CT·MRI·MRA 판독지와 발병 일시, 심장 질환은 관상동맥조영술·스텐트 시술 기록을 챙깁니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "누수·화재 피해는 어떤 서류로 청구하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "사고 경위서, 누수 원인 확인 보고서·소견서, 피해 견적서·수리 영수증·사진을 준비하고, 화재라면 소방서에서 발급하는 화재증명원과 화재 원인 조사 결과가 필요합니다. 금액을 합의하기 전에 보험사에 먼저 사고를 접수하는 것이 좋습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "문의하면 보험 가입을 권유하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "안내 자료와 확인 연락을 드린 뒤, 원하실 때만 상담을 진행합니다. 청구 서류 안내만 필요하셔도 편하게 문의하세요."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
-<!-- 보험 선택 화면 -->
-<div class="screen active" id="selectScreen">
-  <div class="select-header">
-    <div class="brand-badge">
-      <div class="brand-dot"></div>
-      <span>보험해결사 선아</span>
-    </div>
-    <div class="select-title">어떤 보험이<br><em style="color:#FEE500;">궁금하세요?</em></div>
-    <div class="select-sub">원하는 보험을 선택하시면<br>맞춤 비교 상담을 도와드려요</div>
-  </div>
+<a class="skip-link" href="#consult">본문 바로가기</a>
 
-  <div class="select-cards">
-    <div class="ins-card car" onclick="selectInsurance('car')">
-      <div class="ins-icon">🚗</div>
-      <div class="ins-info">
-        <div class="ins-name">자동차보험</div>
-        <div class="ins-desc">주요 보험사 보험료 비교<br>👉 지금 보험료 바로 비교하기</div>
+<!-- ============ 상단 바 ============ -->
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#top" aria-label="보험큐 첫 화면으로">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 8l20 7.5V34c0 12.8-8.5 21.3-20 25-11.5-3.7-20-12.2-20-25V15.5L32 8z" fill="#1F6F5F"/>
+          <path d="M22 32.5l7 7 13.5-14.5" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="brand-text"><strong>보험큐</strong><small>보험해결사 선아</small></span>
+    </a>
+    <nav class="topnav" aria-label="주요 메뉴">
+      <a class="toplink" href="#doc-check">서류 빠른 확인</a>
+      <a class="toplink" href="#consult">상담 문의</a>
+      <a class="topnav-kakao" href="https://pf.kakao.com/_DDESn" target="_blank" rel="noopener noreferrer">카톡 문의</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ 히어로 ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-in">
+      <p class="hero-badge"><span class="dot" aria-hidden="true"></span>병원 인하우스 보험금 청구 · 상담</p>
+      <h1 id="hero-title">병원비 청구 서류,<br><span class="hl">헷갈리실 때 먼저 확인하세요</span></h1>
+      <p class="hero-sub">청구 서류 확인부터 기존 보장 점검·상담까지, 담당자 이선아가 직접 답변드립니다.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#consult">청구 서류 안내 · 문의 남기기</a>
+        <a class="btn btn-kakao" href="https://pf.kakao.com/_DDESn" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.9 3 2.8 6.2 2.8 10.1c0 2.5 1.6 4.7 4.1 6.1-.2.8-.7 2.5-.8 2.9-.1.5.2.5.4.4.2-.1 2.5-1.7 3.6-2.4.6.1 1.2.1 1.9.1 5.1 0 9.2-3.2 9.2-7.1S17.1 3 12 3z"/></svg>
+          카카오톡 채널 바로 문의
+        </a>
       </div>
-      <div class="ins-arrow">›</div>
+      <ul class="hero-trust" aria-label="상담 안내">
+        <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>병원 인하우스 청구·상담 실무</li>
+        <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>부산·경남 대면 · 전국 비대면</li>
+        <li><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8.5l3.2 3.2L13 4.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>주민등록번호·진료기록은 받지 않아요</li>
+      </ul>
     </div>
+  </section>
 
-    <div class="ins-card driver" onclick="selectInsurance('driver')">
-      <div class="ins-icon">🛡️</div>
-      <div class="ins-info">
-        <div class="ins-name">운전자보험</div>
-        <div class="ins-desc">교통사고 법적 비용 보장<br>👉 사고 대비 비용 확인하기</div>
+  <!-- ============ 서류 빠른 확인 ============ -->
+  <section id="doc-check" class="section" aria-labelledby="doc-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">무료로 바로 확인</span>
+        <h2 id="doc-title">자주 찾는 보험금 청구 서류 빠른 확인</h2>
+        <p>상황에 맞는 유형을 고르면 챙길 서류를 한눈에 보여드려요.</p>
       </div>
-      <div class="ins-arrow">›</div>
-    </div>
 
-    <div class="ins-card cancer" onclick="selectInsurance('cancer')">
-      <div class="ins-icon">🩺</div>
-      <div class="ins-info">
-        <div class="ins-name">암보험</div>
-        <div class="ins-desc">암 진단·치료비 전문 설계<br>👉 3초만에 내 보험료 확인하기</div>
+      <div class="tabs" role="tablist" aria-label="보험금 청구 유형">
+        <button type="button" class="tab" role="tab" id="tab-out" aria-selected="true" aria-controls="panel-out" tabindex="0">실손 통원·약값</button>
+        <button type="button" class="tab" role="tab" id="tab-in" aria-selected="false" aria-controls="panel-in" tabindex="-1">입원·수술</button>
+        <button type="button" class="tab" role="tab" id="tab-er" aria-selected="false" aria-controls="panel-er" tabindex="-1">응급실 내원</button>
+        <button type="button" class="tab" role="tab" id="tab-diag" aria-selected="false" aria-controls="panel-diag" tabindex="-1">암·뇌·심장 진단</button>
+        <button type="button" class="tab" role="tab" id="tab-home" aria-selected="false" aria-controls="panel-home" tabindex="-1">화재·일상배상(누수/가전)</button>
       </div>
-      <div class="ins-arrow">›</div>
-    </div>
 
-    <div class="ins-card caregiver" onclick="selectInsurance('caregiver')">
-      <div class="ins-icon">🧑‍⚕️</div>
-      <div class="ins-info">
-        <div class="ins-name">간병보험</div>
-        <div class="ins-desc">간병인 비용·입원 대비 보장<br>👉 간병 비용 지금 확인하기</div>
+      <div class="panels">
+        <!-- 1. 실손 통원·약값 -->
+        <article class="panel active" id="panel-out" role="tabpanel" aria-labelledby="tab-out" data-topic="실손·응급실 청구 서류" data-label="실손 통원·약값">
+          <div class="panel-head">
+            <h3>통원 진료 · 약국 약값 청구 서류</h3>
+            <p>병원 외래 진료와 약국에서 받은 약값을 청구할 때 자주 챙기는 서류예요.</p>
+          </div>
+          <ul class="checks">
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>진료비 계산서·영수증</b><p>진료일·진료과·요양기관이 청구 내용과 일치하는지 확인</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>진료비 세부내역서</b><p>비급여 항목과 횟수 확인</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>진단서 또는 진료확인서</b><p>병명·상병코드 기재 (정액 담보 청구나 보험사 요청 시)</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>진료기록지·처방 기록</b><p>도수치료 등 비급여 치료를 받았다면 함께 챙기기</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>처방전·약제비 영수증</b><p>조제일·조제 약국 표시 확인</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>약제비 세부내역서</b><p>비급여 약품·조제료 항목 확인</p></div></li>
+          </ul>
+          <p class="tip"><b>알아두세요</b>영양제·건강기능식품 영수증은 약제비에서 제외돼요. 실손24에 참여하는 병원·약국이면 앱에서 전산으로 간편하게 청구할 수 있어요.</p>
+          <div class="panel-cta"><button type="button" class="btn btn-primary" data-inquire>이 유형으로 서류/청구 문의하기</button></div>
+        </article>
+
+        <!-- 2. 입원·수술 -->
+        <article class="panel" id="panel-in" role="tabpanel" aria-labelledby="tab-in" data-topic="실손·응급실 청구 서류" data-label="입원·수술" hidden>
+          <div class="panel-head">
+            <h3>입원·수술 청구 서류</h3>
+            <p>퇴원할 때 한 번에 받아두면 나중에 다시 병원을 찾지 않아도 돼요.</p>
+          </div>
+          <ul class="checks">
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>진료비 계산서·영수증</b><p>퇴원 시 수납 영수증</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>진료비 세부내역서</b><p>병실료·수술료·간병료 항목 구분 확인</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>입·퇴원확인서</b><p>입원일·퇴원일·병실 등급 확인 (입원일수 산정)</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>진단서</b><p>입원 사유·상병명</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>수술기록지</b><p>수술명·수술일·수술 방법·마취</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>수술 전후 영상 판독지·조직검사 결과지</b><p>해당되는 경우</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>응급실 경유 입원 시 응급실 영수증</b><p>응급실 진료비가 분리 청구될 수 있어요</p></div></li>
+          </ul>
+          <p class="tip"><b>알아두세요</b>상급병실 차액(1·2인실 등)과 간병비는 보상 여부가 다를 수 있어요. 가입하신 특약과 약관을 함께 확인하세요.</p>
+          <div class="panel-cta"><button type="button" class="btn btn-primary" data-inquire>이 유형으로 서류/청구 문의하기</button></div>
+        </article>
+
+        <!-- 3. 응급실 내원 -->
+        <article class="panel" id="panel-er" role="tabpanel" aria-labelledby="tab-er" data-topic="실손·응급실 청구 서류" data-label="응급실 내원" hidden>
+          <div class="panel-head">
+            <h3>응급실 내원 청구 서류</h3>
+            <p>응급실은 야간·공휴일 진료, 입원 연결, 구급차 이송 등 챙길 서류가 조금 더 많아요.</p>
+          </div>
+          <ul class="checks">
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>진료비 계산서·영수증</b><p>응급실 수납 영수증, 야간·공휴일 가산 표기 확인</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>진료비 세부내역서</b><p>응급의료관리료·응급처치료·응급 CT·MRI·약품·관찰료 항목 확인</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>응급실 진료기록지·초진기록지</b><p>내원 시각·내원 사유·처치 내용</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>중증도 분류(KTAS) 등급</b><p>진료기록지·세부내역서에서 등급 확인</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>진단서 또는 소견서</b><p>진단명·상병코드·내원 경위</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>입원으로 이어졌다면 입·퇴원확인서</b><p>퇴원 시 받은 처방전·약제비 영수증도 함께</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>사설 구급차 이송처치료 영수증·이송확인서</b><p>119 구급차는 무료로 별도 비용 서류가 없어요</p></div></li>
+          </ul>
+          <p class="tip"><b>알아두세요</b>응급의료관리료가 급여인지 비급여인지, 경증·비응급 등급으로 분류됐는지 먼저 확인해 두면 청구가 수월해요.</p>
+          <div class="panel-cta"><button type="button" class="btn btn-primary" data-inquire>이 유형으로 서류/청구 문의하기</button></div>
+        </article>
+
+        <!-- 4. 암·뇌·심장 진단 -->
+        <article class="panel" id="panel-diag" role="tabpanel" aria-labelledby="tab-diag" data-topic="암보험" data-label="암·뇌·심장 진단" hidden>
+          <div class="panel-head">
+            <h3>암·뇌·심장 진단비 청구 서류</h3>
+            <p>진단이 확정된 시점과 그 근거를 보여주는 서류가 핵심이에요.</p>
+          </div>
+          <ul class="checks">
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>진단서</b><p>병명·상병코드·최초 진단일, '진단 확정' 상태 기재</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>조직검사 결과지·병리보고서</b><p>암 진단의 핵심 증빙</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>영상 판독지</b><p>CT·MRI·PET·내시경 등 (암 종에 따라 다름)</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>수술기록지·입·퇴원확인서</b><p>수술·입원 치료를 받았다면 함께</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>뇌 CT·MRI·MRA 판독지와 발병 일시</b><p>뇌출혈·뇌경색 구분</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>관상동맥조영술·스텐트 시술 기록</b><p>심전도·심근효소 검사 결과 포함</p></div></li>
+          </ul>
+          <p class="tip"><b>알아두세요</b>갑상선암·기타피부암·경계성 종양 등은 지급률이 달라질 수 있는 '유사암'에 해당할 수 있어요. 감액기간도 함께 확인하세요.</p>
+          <div class="panel-cta"><button type="button" class="btn btn-primary" data-inquire>이 유형으로 서류/청구 문의하기</button></div>
+        </article>
+
+        <!-- 5. 화재·일상배상(누수/가전) -->
+        <article class="panel" id="panel-home" role="tabpanel" aria-labelledby="tab-home" data-topic="기타 문의" data-label="화재·일상배상(누수/가전)" hidden>
+          <div class="panel-head">
+            <h3>누수·화재·일상생활배상책임 청구 서류</h3>
+            <p>내 재산의 피해인지, 이웃에게 입힌 배상인지에 따라 청구하는 담보가 달라져요.</p>
+          </div>
+          <ul class="checks">
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>사고 경위서</b><p>발견 일시·장소·확인된 원인</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>누수 원인 확인 보고서·소견서</b><p>누수탐지 업체 보고서, 배관 수리 기사 소견</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>피해 견적서·수리 영수증·사진</b><p>피해 범위 확인</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>관리사무소 확인서</b><p>공용 배관 여부 등 책임 범위 확인</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>합의서·위로금 지급 영수증</b><p>이웃에게 배상한 경우</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>화재증명원·화재 원인 조사 결과</b><p>화재증명원은 관할 소방서에서 발급</p></div></li>
+            <li><span class="ck" aria-hidden="true">✓</span><div><b>재산 피해 내역·견적·영수증·사진</b><p>가전·가재도구 등 내 재산의 손해</p></div></li>
+          </ul>
+          <p class="tip"><b>알아두세요</b>금액을 합의하거나 수리하기 전에 보험사에 먼저 사고 접수부터 해 두세요. 가전 고장도 화재·누수 등 원인이 확인되면 해당 특약에 따라 보상 여부가 달라질 수 있어요.</p>
+          <div class="panel-cta"><button type="button" class="btn btn-primary" data-inquire>이 유형으로 서류/청구 문의하기</button></div>
+        </article>
       </div>
-      <div class="ins-arrow">›</div>
-    </div>
 
-    <div class="ins-card dementia" onclick="selectInsurance('dementia')">
-      <div class="ins-icon">🧠</div>
-      <div class="ins-info">
-        <div class="ins-name">치매보험</div>
-        <div class="ins-desc">치매 진단비·장기요양 전문 설계<br>👉 치매 대비 보험료 확인하기</div>
+      <p class="sec-note">병원·보험사·가입 세대에 따라 필요한 서류가 달라질 수 있어요. 헷갈리는 서류는 문의를 남겨주시면 확인해 드립니다.</p>
+    </div>
+  </section>
+
+  <!-- ============ 상담 문의 ============ -->
+  <section id="consult" class="section section-form" aria-labelledby="consult-title">
+    <div class="container narrow">
+      <div class="sec-head">
+        <span class="sec-kicker">상담 문의</span>
+        <h2 id="consult-title">청구 서류 안내 · 상담 문의</h2>
+        <p class="expect">안내 자료와 확인 연락을 드린 뒤, 원하실 때만 상담을 진행합니다.</p>
       </div>
-      <div class="ins-arrow">›</div>
-    </div>
-  </div>
-</div>
 
-<!-- 폼 화면 -->
-<div class="screen" id="formScreen">
-  <div class="form-top">
-    <div class="form-hero" id="formHero">
-      <button class="back-btn" onclick="goBack()">‹</button>
-      <div class="form-hero-icon" id="formIcon"></div>
-      <div class="form-hero-title" id="formTitle"></div>
-      <div class="form-hero-sub" id="formSub"></div>
-    </div>
+      <ol class="steps" aria-label="진행 순서">
+        <li><span><b>문의 남기기</b>관심 분야를 고르고 연락처를 남겨주세요</span></li>
+        <li><span><b>안내 자료·확인 연락</b>남겨주신 연락처로 안내와 확인 연락을 드려요</span></li>
+        <li><span><b>원하실 때만 상담</b>필요하다고 느끼실 때 상담을 이어가요</span></li>
+      </ol>
 
-    <!-- 보험사 배너 -->
-    <div class="insurer-bar" id="insurerBar" style="display:none">
-      <div class="insurer-logo"><div class="dot" style="background:#1a7fe8"></div>37개 보험사 전체 취급</div>
-      <div class="insurer-logo"><div class="dot" style="background:#f47b20"></div>삼성·한화·교보·KB·DB·메리츠</div>
-      <div class="insurer-logo"><div class="dot" style="background:#2ecc71"></div>현대·흥국·롯데·MG 등 전사</div>
-    </div>
-  </div>
+      <div class="form-card">
+        <noscript>
+          <p class="noscript-note">문의 폼을 보내려면 자바스크립트가 필요합니다. 카카오톡 채널(보험해결사 선아)로 문의해 주세요.</p>
+        </noscript>
 
-  <div class="form-body">
-    <div class="form-notice" id="formNotice"></div>
+        <p class="topic-notice" id="topicNotice" hidden>선택하신 유형: <b id="topicNoticeText"></b></p>
 
-    <div class="field-group">
-      <div class="field-label">이름</div>
-      <input type="text" id="name" placeholder="예) 홍길동" />
-      <div class="field-error" id="nameError">이름을 입력해 주세요</div>
-    </div>
+        <form id="consultForm" novalidate>
+          <fieldset class="field">
+            <legend>관심 분야 <span class="req">필수</span></legend>
+            <div class="chips" role="radiogroup" aria-label="관심 분야">
+              <label class="chip"><input type="radio" name="interest" value="실손·응급실 청구 서류"><span>실손·응급실 청구 서류</span></label>
+              <label class="chip"><input type="radio" name="interest" value="보장 점검"><span>보장 점검</span></label>
+              <label class="chip"><input type="radio" name="interest" value="자동차보험"><span>자동차보험</span></label>
+              <label class="chip"><input type="radio" name="interest" value="운전자보험"><span>운전자보험</span></label>
+              <label class="chip"><input type="radio" name="interest" value="암보험"><span>암보험</span></label>
+              <label class="chip"><input type="radio" name="interest" value="간병보험"><span>간병보험</span></label>
+              <label class="chip"><input type="radio" name="interest" value="치매보험"><span>치매보험</span></label>
+              <label class="chip"><input type="radio" name="interest" value="기타 문의"><span>기타 문의</span></label>
+            </div>
+            <p class="field-error" id="interestError" hidden>관심 분야를 선택해 주세요.</p>
+          </fieldset>
 
-    <div class="field-group">
-      <div class="field-label">생년월일</div>
-      <input type="text" id="birth" placeholder="예) 850101 (6자리)" maxlength="6" />
-      <div class="field-error" id="birthError">생년월일 6자리를 입력해 주세요</div>
-    </div>
+          <div class="grid-2">
+            <div class="field">
+              <label for="name">이름</label>
+              <input type="text" id="name" name="name" autocomplete="name" placeholder="예) 홍길동">
+              <p class="field-error" id="nameError" hidden>이름을 입력해 주세요.</p>
+            </div>
+            <div class="field">
+              <label for="phone">연락처</label>
+              <div class="phone-wrap">
+                <span class="phone-prefix">010</span>
+                <input type="tel" id="phone" name="phone" inputmode="numeric" autocomplete="tel-national" maxlength="8" placeholder="'-' 빼고 8자리" aria-label="연락처 뒤 8자리">
+              </div>
+              <p class="field-error" id="phoneError" hidden>연락처를 입력해 주세요. ('-' 빼고 8자리)</p>
+            </div>
+          </div>
 
-    <div class="field-group">
-      <div class="field-label">연락처</div>
-      <div class="phone-wrap">
-        <div class="phone-prefix">010</div>
-        <input type="tel" id="phone" placeholder="'-' 제외하고 입력" maxlength="8" />
+          <fieldset class="field">
+            <legend>연락받기 편한 시간 <span class="opt">선택</span></legend>
+            <div class="chips" role="radiogroup" aria-label="연락받기 편한 시간">
+              <label class="chip"><input type="radio" name="contactTime" value="오전"><span>오전</span></label>
+              <label class="chip"><input type="radio" name="contactTime" value="오후"><span>오후</span></label>
+              <label class="chip"><input type="radio" name="contactTime" value="저녁"><span>저녁</span></label>
+              <label class="chip"><input type="radio" name="contactTime" value="문자·카톡 우선"><span>문자·카톡 우선</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="question">궁금한 점 한 줄 <span class="opt">선택</span></label>
+            <input type="text" id="question" name="question" maxlength="100" placeholder="예) 응급실 다녀왔는데 어떤 서류를 챙겨야 하나요?">
+          </div>
+
+          <p class="safe-note">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="10.5" width="14" height="9.5" rx="2.2" stroke="currentColor" stroke-width="2"/><path d="M8.2 10.5V8a3.8 3.8 0 017.6 0v2.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span>주민등록번호나 세부 진료기록은 남기지 않으셔도 됩니다.</span>
+          </p>
+
+          <div class="consents">
+            <div class="consent">
+              <label class="consent-row">
+                <input type="checkbox" id="agreePrivacy" name="agreePrivacy">
+                <span class="consent-text"><b>[필수]</b> 안내 자료 발송 및 신청 확인 연락을 위한 개인정보 수집·이용 동의</span>
+              </label>
+              <details class="consent-details">
+                <summary>수집 항목 · 목적 · 보유 기간 · 거부 권리 보기</summary>
+                <ul>
+                  <li><b>수집 항목</b> 이름, 연락처, 관심 분야, 연락받기 편한 시간, 문의 내용</li>
+                  <li><b>수집 목적</b> 안내 자료 발송, 신청 확인 및 상담 연락</li>
+                  <li><b>보유 기간</b> 목적 달성 시까지 보관 후 지체 없이 파기 (관계 법령에 따라 보존이 필요한 경우 해당 기간 보관)</li>
+                  <li><b>동의 거부 권리</b> 동의를 거부하실 수 있으며, 이 경우 안내 자료 발송과 확인 연락이 어려울 수 있습니다.</li>
+                </ul>
+              </details>
+            </div>
+
+            <div class="consent">
+              <label class="consent-row">
+                <input type="checkbox" id="agreeMarketing" name="agreeMarketing">
+                <span class="consent-text"><b class="opt-tag">[선택]</b> 보험 상담 및 보장 점검 안내를 위한 마케팅 활용 동의</span>
+              </label>
+            </div>
+
+            <div class="consent">
+              <label class="consent-row">
+                <input type="checkbox" id="agreeAds" name="agreeAds">
+                <span class="consent-text"><b class="opt-tag">[선택]</b> 문자·카카오톡 등 광고성 정보 수신 동의</span>
+              </label>
+            </div>
+
+            <p class="consent-help">[선택] 항목은 동의하지 않으셔도 문의하실 수 있습니다.</p>
+            <p class="field-error" id="consentError" hidden>개인정보 수집·이용 동의(필수)에 체크해 주세요.</p>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="submitBtn">청구 서류 안내 · 문의 남기기</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="success" id="successBox" hidden>
+          <div class="success-icon" aria-hidden="true">✓</div>
+          <h3>문의가 접수되었습니다</h3>
+          <p>안내 자료와 확인 연락을 드린 뒤,<br>원하실 때만 상담을 진행합니다.</p>
+          <a class="btn btn-kakao btn-block" href="https://pf.kakao.com/_DDESn" target="_blank" rel="noopener noreferrer">카카오톡 채널로 바로 문의하기</a>
+          <button type="button" class="btn btn-ghost btn-block" id="newInquiryBtn">새 문의 남기기</button>
+        </div>
       </div>
-      <div class="field-error" id="phoneError">연락처를 입력해 주세요</div>
     </div>
-  </div>
+  </section>
 
-  <div class="bottom-cta">
-    <button class="btn-submit" id="btnSubmit" onclick="submitForm()">
-      🔍 비교 상담 신청하기
-    </button>
-    <div class="bottom-notice">
-      정확한 설계를 위해 추가 정보는 상담 시 안내드립니다 🔒
+  <!-- ============ 바로 연결 ============ -->
+  <section class="section section-links" aria-labelledby="links-title">
+    <div class="container">
+      <h2 class="links-title" id="links-title">바로 연결하기</h2>
+      <div class="link-cards">
+        <a class="link-card kakao" href="https://pf.kakao.com/_DDESn" target="_blank" rel="noopener noreferrer">
+          <span class="lc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.9 3 2.8 6.2 2.8 10.1c0 2.5 1.6 4.7 4.1 6.1-.2.8-.7 2.5-.8 2.9-.1.5.2.5.4.4.2-.1 2.5-1.7 3.6-2.4.6.1 1.2.1 1.9.1 5.1 0 9.2-3.2 9.2-7.1S17.1 3 12 3z"/></svg></span>
+          <span class="lc-body"><b>카카오톡 채널 보험해결사 선아</b><small>질문만 남겨도 OK · 채널로 바로 연결</small></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="link-card blog" href="https://blog.naver.com/suna9629" target="_blank" rel="noopener noreferrer">
+          <span class="lc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 4h11.2c2.7 0 4.8 2.1 4.8 4.8v6.4c0 2.7-2.1 4.8-4.8 4.8H5c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2zm1.6 4.2v7.6h2.1v-4.3l2.9 4.3h2V8.2h-2.1v4.3l-2.9-4.3H6.6z"/></svg></span>
+          <span class="lc-body"><b>네이버 블로그</b><small>보험금 청구·보장 정보 글 모음</small></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+        <a class="link-card play" href="https://play.google.com/store/apps/details?id=com.suna.insurancehelper2" target="_blank" rel="noopener noreferrer">
+          <span class="lc-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.5 3.3l10.9 8.7-10.9 8.7c-.4-.2-.7-.7-.7-1.3V4.6c0-.6.3-1.1.7-1.3zm12.6 10.1l2.7 2.2c.8.6.8 1.7 0 2.4l-2.7 2.1-3.2-3.4 3.2-3.3zm0-3.1L13.9 12l3.2 3.4 2.7-2.2c.8-.6.8-1.8 0-2.4l-2.7-2.5zM4.8 2.9l10.6 8.5-2.2 2.3-8.4-10.8z"/></svg></span>
+          <span class="lc-body"><b>Google Play 보험큐 앱</b><small>보험큐 앱으로 간편하게 문의</small></span>
+          <span class="arrow" aria-hidden="true">›</span>
+        </a>
+      </div>
     </div>
-  </div>
-</div>
+  </section>
 
-<!-- 완료 화면 -->
-<div class="screen" id="completeScreen">
-  <div class="complete-icon" id="completeIcon">✅</div>
-  <div class="complete-title">접수 완료!</div>
-  <div class="complete-desc">
-    정보가 성공적으로 전달됐어요.<br>
-    보험큐 전문가가 직접 비교 후<br>
-    <strong>당일 내 연락</strong>드려요 😊
+</main>
+
+<!-- ============ 푸터 ============ -->
+<footer class="footer">
+  <div class="container">
+    <p class="footer-brand">보험큐 · 보험해결사 선아</p>
+    <p>이 페이지는 보험금 청구 서류와 보장 점검에 관한 일반적인 정보를 안내하는 자료입니다. 보험금 지급 여부와 지급 금액은 가입하신 보험 상품의 약관, 가입 세대, 그리고 보험사의 심사 결과에 따라 달라질 수 있습니다.</p>
+    <p>필요한 서류와 보상 범위는 병원·보험사·진료 내용에 따라 다를 수 있으며, 페이지의 내용은 특정 상품의 가입 권유나 보장의 확정을 의미하지 않습니다. 페이지에 남겨주신 정보는 안내 자료 발송과 상담 연락 목적으로만 사용합니다.</p>
+    <!-- [소속 대리점 / 협회 등록번호 기재란] 소속 대리점·보험협회(GA) 등록번호가 확정되면
+         이 파일 맨 아래 스크립트의 ORG_INFO 변수에 한 줄로 넣어 주세요. 예) '소속: ○○대리점 · 협회 등록번호: 000-00-00000' -->
+    <p class="org-info" id="orgInfo" hidden></p>
+    <p class="copyright">© 2026 보험큐 · 보험해결사 선아</p>
   </div>
-  <div class="complete-info">
-    📋 정확한 설계를 위해<br>
-    추가 정보는 상담 시 안내드립니다
-  </div>
-  <button class="btn-kakao" onclick="window.open('https://pf.kakao.com/_DDESn/friend', '_blank')">
-    💬 카카오톡 채널 바로가기
-  </button>
-  <button class="btn-back-home" onclick="goHome()">
-    처음으로 돌아가기
-  </button>
-</div>
+</footer>
 
 <script>
-let currentType = '';
+(function () {
+  'use strict';
 
-const config = {
-  car: {
-    name: '자동차보험',
-    icon: '🚗',
-    title: '자동차보험,\n제대로 비교하고 가입하셨나요?',
-    sub: '주요 보험사별 보험료를 비교해드려요',
-    notice: '<strong>이름, 생년월일, 연락처</strong>만 입력하시면\n보험큐 전문가가 직접 비교해드려요 😊',
-    btnColor: 'car',
-    showInsurer: true,
-  },
-  driver: {
-    name: '운전자보험',
-    icon: '🛡️',
-    title: '운전자보험,\n혹시 없으신가요?',
-    sub: '교통사고 법적 비용, 운전자보험으로 대비하세요',
-    notice: '<strong>이름, 생년월일, 연락처</strong>만 입력하시면\n보험큐 전문가가 맞춤 설계해드려요 😊',
-    btnColor: 'driver',
-    showInsurer: true,
-  },
-  cancer: {
-    name: '암보험',
-    icon: '🩺',
-    title: '암보험,\n제대로 준비하셨나요?',
-    sub: '연령별 맞춤 암보험 비교 설계를 도와드려요',
-    notice: '<strong>이름, 생년월일, 연락처</strong>만 입력하시면\n보험큐 전문가가 맞춤 설계해드려요 😊',
-    btnColor: 'cancer',
-    showInsurer: true,
-  },
-  caregiver: {
-    name: '간병보험',
-    icon: '🧑‍⚕️',
-    title: '간병보험,\n혹시 준비되셨나요?',
-    sub: '갑작스런 입원·간병인 비용, 미리 대비하세요',
-    notice: '<strong>이름, 생년월일, 연락처</strong>만 입력하시면\n보험큐 전문가가 맞춤 설계해드려요 😊',
-    btnColor: 'caregiver',
-    showInsurer: true,
-  },
-  dementia: {
-    name: '치매보험',
-    icon: '🧠',
-    title: '치매보험,\n부모님 걱정되지 않으세요?',
-    sub: '치매 진단비·장기요양 비용 전문 설계를 도와드려요',
-    notice: '<strong>이름, 생년월일, 연락처</strong>만 입력하시면\n보험큐 전문가가 맞춤 설계해드려요 😊',
-    btnColor: 'dementia',
-    showInsurer: true,
+  /* ============================================================
+     [선아님 기재란]
+     소속 대리점·협회(GA) 등록번호가 확정되면 아래 문자열에 한 줄로 넣어 주세요.
+     예) '소속: ○○대리점 · 보험협회 등록번호: 000-00-00000'
+     비워 두면 화면에 표시되지 않습니다.
+     ============================================================ */
+  var ORG_INFO = '';
+
+  /* 기존 보험큐 문의 폼(Formspree) 주소 — 그대로 유지 */
+  var FORM_ENDPOINT = 'https://formspree.io/f/mzdopyyv';
+
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function scrollToEl(el, block) {
+    if (!el) return;
+    el.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: block || 'start' });
   }
-};
 
-function selectInsurance(type) {
-  currentType = type;
-  const c = config[type];
+  var orgEl = document.getElementById('orgInfo');
+  if (ORG_INFO && orgEl) {
+    orgEl.textContent = ORG_INFO;
+    orgEl.hidden = false;
+  }
 
-  // 폼 설정
-  document.getElementById('formHero').className = 'form-hero ' + type;
-  document.getElementById('formIcon').textContent = c.icon;
-  document.getElementById('formTitle').textContent = c.title;
-  document.getElementById('formSub').textContent = c.sub;
-  document.getElementById('formNotice').innerHTML = c.notice.replace('\n', '<br>');
-  document.getElementById('insurerBar').style.display = c.showInsurer ? 'flex' : 'none';
+  /* ============ 1) 보험금 청구 서류 빠른 확인 탭 ============ */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"]'));
 
-  const btn = document.getElementById('btnSubmit');
-  btn.className = 'btn-submit ' + c.btnColor;
+  function activateTab(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+    });
+    panels.forEach(function (p) {
+      var on = p.id === tab.getAttribute('aria-controls');
+      p.classList.toggle('active', on);
+      p.hidden = !on;
+    });
+  }
 
-  // 입력값 초기화
-  document.getElementById('name').value = '';
-  document.getElementById('birth').value = '';
-  document.getElementById('phone').value = '';
-  ['nameError','birthError','phoneError'].forEach(id => {
-    document.getElementById(id).classList.remove('show');
-  });
-  ['name','birth','phone'].forEach(id => {
-    document.getElementById(id).classList.remove('error');
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener('click', function () { activateTab(tab); });
+    tab.addEventListener('keydown', function (e) {
+      var idx = null;
+      if (e.key === 'ArrowRight' || e.key === 'ArrowDown') idx = (i + 1) % tabs.length;
+      else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') idx = (i - 1 + tabs.length) % tabs.length;
+      else if (e.key === 'Home') idx = 0;
+      else if (e.key === 'End') idx = tabs.length - 1;
+      if (idx !== null) {
+        e.preventDefault();
+        tabs[idx].focus();
+        activateTab(tabs[idx]);
+      }
+    });
   });
 
-  // 화면 전환
-  document.getElementById('selectScreen').classList.remove('active');
-  document.getElementById('formScreen').classList.add('active');
-  document.getElementById('completeScreen').classList.remove('active');
-  window.scrollTo(0, 0);
-}
-
-function goBack() {
-  document.getElementById('formScreen').classList.remove('active');
-  document.getElementById('selectScreen').classList.add('active');
-  window.scrollTo(0, 0);
-}
-
-function goHome() {
-  document.getElementById('completeScreen').classList.remove('active');
-  document.getElementById('selectScreen').classList.add('active');
-  window.scrollTo(0, 0);
-}
-
-function validateForm() {
-  let valid = true;
-
-  const name = document.getElementById('name');
-  const nameErr = document.getElementById('nameError');
-  if (!name.value.trim()) {
-    name.classList.add('error'); nameErr.classList.add('show'); valid = false;
-  } else {
-    name.classList.remove('error'); nameErr.classList.remove('show');
+  if (tabs.length) {
+    var initialTab = tabs.filter(function (t) { return t.getAttribute('aria-selected') === 'true'; })[0] || tabs[0];
+    activateTab(initialTab);
   }
 
-  const birth = document.getElementById('birth');
-  const birthErr = document.getElementById('birthError');
-  if (!birth.value.trim() || birth.value.length < 6) {
-    birth.classList.add('error'); birthErr.classList.add('show'); valid = false;
-  } else {
-    birth.classList.remove('error'); birthErr.classList.remove('show');
+  /* ============ 2) 문의 폼 ============ */
+  var form = document.getElementById('consultForm');
+  var formCard = form.closest('.form-card');
+  var successBox = document.getElementById('successBox');
+  var submitBtn = document.getElementById('submitBtn');
+  var statusEl = document.getElementById('formStatus');
+  var topicNotice = document.getElementById('topicNotice');
+  var topicNoticeText = document.getElementById('topicNoticeText');
+  var nameInput = document.getElementById('name');
+  var phone = document.getElementById('phone');
+  var questionInput = document.getElementById('question');
+  var agreePrivacy = document.getElementById('agreePrivacy');
+  var agreeMarketing = document.getElementById('agreeMarketing');
+  var agreeAds = document.getElementById('agreeAds');
+  var inquiryTopic = ''; // 서류 탭에서 넘어온 경우의 유형 이름
+
+  function setError(id, on) {
+    var el = document.getElementById(id);
+    if (el) el.hidden = !on;
+  }
+  function markInvalid(input, on) {
+    if (!input) return;
+    input.classList.toggle('invalid', on);
+    input.setAttribute('aria-invalid', on ? 'true' : 'false');
   }
 
-  const phone = document.getElementById('phone');
-  const phoneErr = document.getElementById('phoneError');
-  if (!phone.value.trim() || phone.value.length < 7) {
-    phone.classList.add('error'); phoneErr.classList.add('show'); valid = false;
-  } else {
-    phone.classList.remove('error'); phoneErr.classList.remove('show');
-  }
-
-  return valid;
-}
-
-function submitForm() {
-  if (!validateForm()) return;
-
-  const btn = document.getElementById('btnSubmit');
-  btn.textContent = '전송 중...';
-  btn.disabled = true;
-
-  const data = {
-    보험종류: config[currentType].name,
-    이름: document.getElementById('name').value,
-    생년월일: document.getElementById('birth').value,
-    연락처: '010-' + document.getElementById('phone').value,
-    신청시간: new Date().toLocaleString('ko-KR'),
-  };
-
-  fetch('https://formspree.io/f/mzdopyyv', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-    body: JSON.stringify(data)
-  })
-  .then(res => res.json().then(json => ({ ok: res.ok, json })))
-  .then(({ ok, json }) => {
-    if (ok) {
-      document.getElementById('formScreen').classList.remove('active');
-      const cs = document.getElementById('completeScreen');
-      cs.classList.add('active');
-      cs.style.display = 'block';
-
-      const icon = document.getElementById('completeIcon');
-      icon.className = 'complete-icon ' + currentType;
-      icon.textContent = '✅';
-
-      window.scrollTo(0, 0);
-    } else {
-      alert('오류: ' + (json.error || '잠시 후 다시 시도해 주세요'));
-      btn.textContent = '🔍 비교 상담 신청하기';
-      btn.disabled = false;
+  // 연락처: 숫자만 8자리
+  phone.addEventListener('input', function () {
+    this.value = this.value.replace(/[^0-9]/g, '').slice(0, 8);
+    if (this.value.replace(/[^0-9]/g, '').length >= 7) {
+      setError('phoneError', false);
+      markInvalid(this, false);
     }
-  })
-  .catch(() => {
-    alert('전송 중 오류가 발생했어요. 잠시 후 다시 시도해 주세요.');
-    btn.textContent = '🔍 비교 상담 신청하기';
-    btn.disabled = false;
   });
-}
 
-// 숫자만
-document.getElementById('birth').addEventListener('input', function() {
-  this.value = this.value.replace(/[^0-9]/g, '');
-});
-document.getElementById('phone').addEventListener('input', function() {
-  this.value = this.value.replace(/[^0-9]/g, '');
-});
+  nameInput.addEventListener('input', function () {
+    if (this.value.trim()) {
+      setError('nameError', false);
+      markInvalid(this, false);
+    }
+  });
+
+  // 관심 분야를 직접 고르면 '서류 탭에서 넘어온 유형' 안내는 해제
+  Array.prototype.forEach.call(document.querySelectorAll('input[name="interest"]'), function (r) {
+    r.addEventListener('change', function () {
+      if (this.checked) {
+        setError('interestError', false);
+        inquiryTopic = '';
+        topicNotice.hidden = true;
+      }
+    });
+  });
+
+  agreePrivacy.addEventListener('change', function () {
+    if (this.checked) setError('consentError', false);
+  });
+
+  // '이 유형으로 서류/청구 문의하기' → 관심 분야 자동 선택 + 폼으로 이동
+  Array.prototype.forEach.call(document.querySelectorAll('[data-inquire]'), function (btn) {
+    btn.addEventListener('click', function () {
+      var panel = this.closest('.panel');
+      if (!panel) return;
+      var topic = panel.getAttribute('data-topic');
+      var label = panel.getAttribute('data-label');
+      var target = null;
+      Array.prototype.forEach.call(document.querySelectorAll('input[name="interest"]'), function (r) {
+        if (r.value === topic) target = r;
+      });
+      if (target) {
+        target.checked = true;
+        setError('interestError', false);
+      }
+      inquiryTopic = label;
+      topicNoticeText.textContent = label;
+      topicNotice.hidden = false;
+      scrollToEl(document.getElementById('consult'), 'start');
+    });
+  });
+
+  function validate() {
+    var ok = true;
+    var interest = form.querySelector('input[name="interest"]:checked');
+    if (!interest) { setError('interestError', true); ok = false; }
+    if (!nameInput.value.trim()) { setError('nameError', true); markInvalid(nameInput, true); ok = false; }
+    if (phone.value.replace(/[^0-9]/g, '').length < 7) { setError('phoneError', true); markInvalid(phone, true); ok = false; }
+    if (!agreePrivacy.checked) { setError('consentError', true); ok = false; }
+    return ok;
+  }
+
+  function restoreButton() {
+    submitBtn.disabled = false;
+    submitBtn.textContent = '청구 서류 안내 · 문의 남기기';
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    statusEl.textContent = '';
+    statusEl.classList.remove('error');
+
+    if (!validate()) {
+      var firstErr = form.querySelector('.field-error:not([hidden])');
+      if (firstErr) scrollToEl(firstErr, 'center');
+      return;
+    }
+
+    var interest = form.querySelector('input[name="interest"]:checked').value;
+    var timeSel = form.querySelector('input[name="contactTime"]:checked');
+    var data = {
+      _subject: '[보험큐] ' + interest + ' - ' + nameInput.value.trim(),
+      보험종류: interest,                               // 기존 키 유지
+      이름: nameInput.value.trim(),                      // 기존 키 유지
+      연락처: '010-' + phone.value.replace(/[^0-9]/g, ''), // 기존 키 유지 (010- + 8자리)
+      연락가능시간: timeSel ? timeSel.value : '선택 안 함',
+      개인정보동의: '동의',
+      마케팅동의: agreeMarketing.checked ? '동의' : '미동의',
+      광고수신동의: agreeAds.checked ? '동의' : '미동의',
+      신청시간: new Date().toLocaleString('ko-KR')      // 기존 키 유지
+    };
+    var q = questionInput.value.trim();
+    if (q) data.문의내용 = q;
+    if (inquiryTopic) data.문의주제 = inquiryTopic;
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = '전송 중...';
+
+    fetch(FORM_ENDPOINT, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+      body: JSON.stringify(data)
+    })
+      .then(function (res) {
+        return res.json().catch(function () { return {}; }).then(function (json) {
+          return { ok: res.ok, json: json };
+        });
+      })
+      .then(function (r) {
+        if (!r.ok) throw new Error('formspree');
+        form.hidden = true;
+        successBox.hidden = false;
+        scrollToEl(formCard, 'start');
+      })
+      .catch(function () {
+        statusEl.textContent = '전송 중 문제가 생겼어요. 잠시 후 다시 시도하시거나, 카카오톡 채널로 문의해 주세요.';
+        statusEl.classList.add('error');
+      })
+      .then(function () {
+        restoreButton();
+      });
+  });
+
+  // '새 문의 남기기'
+  document.getElementById('newInquiryBtn').addEventListener('click', function () {
+    form.reset();
+    inquiryTopic = '';
+    topicNotice.hidden = true;
+    statusEl.textContent = '';
+    statusEl.classList.remove('error');
+    ['interestError', 'nameError', 'phoneError', 'consentError'].forEach(function (id) { setError(id, false); });
+    markInvalid(nameInput, false);
+    markInvalid(phone, false);
+    successBox.hidden = true;
+    form.hidden = false;
+    scrollToEl(formCard, 'start');
+  });
+})();
 </script>
 </body>
 </html>
